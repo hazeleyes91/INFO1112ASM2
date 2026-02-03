@@ -1,0 +1,9 @@
+{
+    "username": "player2 - auto",
+    "client_mode": "auto",
+    "ollama_config": {
+        "ollama_host": "localhost",
+        "ollama_port": 11434,
+        "ollama_model": "gemma3:4b"
+    }
+}

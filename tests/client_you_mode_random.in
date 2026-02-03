@@ -1,0 +1,3 @@
+CONNECT localhost:7777
+EXIT_AFTER_FINAL
+
